@@ -1,0 +1,14 @@
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+      - stages/01_download.py
+    outs:
+      - download/B3DB_regression.tsv
+  build:
+    cmd: python stages/02_build.py
+    deps:
+      - stages/02_build.py
+      - download/B3DB_regression.tsv
+    outs:
+      - brick/data.parquet

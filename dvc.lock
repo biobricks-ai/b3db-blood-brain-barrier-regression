@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: afcc5b7d86d678389f6d82322416eaa1
+      size: 548
+    outs:
+    - path: download/B3DB_regression.tsv
+      hash: md5
+      md5: 70db033c88ee5030f013627e7ebbc047
+      size: 378224
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download/B3DB_regression.tsv
+      hash: md5
+      md5: 70db033c88ee5030f013627e7ebbc047
+      size: 378224
+    - path: stages/02_build.py
+      hash: md5
+      md5: 007133b4ae0ccccdcb1abe9c16108f95
+      size: 1471
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: edf565b42ba5446b80ddd715442b09a6
+      size: 177630

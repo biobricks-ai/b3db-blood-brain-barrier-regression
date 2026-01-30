@@ -1,0 +1,13 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@type": "DataDownload",
+  "name": "B3DB Regression Dataset",
+  "url": "https://raw.githubusercontent.com/theochem/B3DB/main/B3DB/B3DB_regression.tsv",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "https://github.com/theochem/B3DB",
+  "license": "https://opensource.org/licenses/MIT",
+  "citation": "Meng, F., et al. (2021). B3DB: A curated Blood-Brain Barrier Database. (GitHub repository)"
+}

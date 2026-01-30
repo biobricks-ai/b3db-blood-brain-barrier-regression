@@ -1,0 +1,51 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
+  },
+  "columns": [
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string",
+      "dataType": "string"
+    },
+    {
+      "name": "inchi",
+      "@type": "cheminf:CHEMINF_000113",
+      "description": "InChI string",
+      "dataType": "string"
+    },
+    {
+      "name": "logbb",
+      "@type": "obo:BAO_0002120",
+      "description": "Logarithm of the brain-to-plasma concentration ratio (logBB)",
+      "dataType": "float"
+    },
+    {
+      "name": "compound_name",
+      "@type": "rdfs:label",
+      "description": "Common name of the compound",
+      "dataType": "string"
+    },
+    {
+      "name": "cid",
+      "@type": "cheminf:CHEMINF_000140",
+      "description": "PubChem Compound ID",
+      "dataType": "string"
+    },
+    {
+      "name": "iupac_name",
+      "@type": "cheminf:CHEMINF_000107",
+      "description": "IUPAC Name",
+      "dataType": "string"
+    },
+    {
+      "name": "group",
+      "description": "Dataset grouping (e.g., Training, Test)",
+      "dataType": "string"
+    }
+  ]
+}

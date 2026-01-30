@@ -1,0 +1,6 @@
+{
+  "@context": {"@vocab": "https://schema.org/"},
+  "@type": "CreativeWork",
+  "license": "https://opensource.org/licenses/MIT",
+  "usageInfo": "Free for use under the MIT License."
+}
